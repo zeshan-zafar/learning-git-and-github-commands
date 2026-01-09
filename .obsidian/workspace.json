@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "git/push code step.md",
+                "file": "github/obsedian.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "push code step"
+              "title": "obsedian"
             }
           }
         ]
@@ -185,8 +185,9 @@
   },
   "active": "c76c4265d23b273b",
   "lastOpenFiles": [
-    "git/Git commands.md",
     "git/push code step.md",
+    "github/obsedian.md",
+    "git/Git commands.md",
     "github/key point.md",
     "github/Defination github.md",
     "github",
