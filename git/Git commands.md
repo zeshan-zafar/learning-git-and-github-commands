@@ -30,21 +30,21 @@ git push -u origin main
 phir app apna code github per push karany kee lye use karaty ha 
 
 
-git branch 
+**git branch** 
 ye command app koo bataty ha app kee kya branch ha app iss waqat kon see branch per ha iss kee sath * aa jaye gaaa
 
-git branch -M aggy branch ka name 
+**git branch -M aggy branch ka name** 
 ye command app kee main branch ka name change karany kee lyeee
 
-git add aggy file ka name 
+**git add aggy file ka name** 
 yee file sirf uss koo staging karry geee joo name likha  ha 
 
-git rm --catched aggy file ka name 
+**git rm --catched aggy file ka name** 
 yee command agay galty see staging per chalyy gaye ha tuu uss koo wapis lanyy kee lyee
 
-git checkout 
+**git checkout** 
 ye command hum tabb use karaty ha jabb hum active branch see kissy dusryy branch per janny kee lyeee or
 
-git checkout -b branch name
+**git checkout -b branch name**
 ye command naye branch bnany kee lyee or joo naye branch banaye ha usss per active hoo jaye geee
 
