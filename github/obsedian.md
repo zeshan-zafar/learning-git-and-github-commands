@@ -1,0 +1,1 @@
+same kamm joo ratt koo kya thaa 
